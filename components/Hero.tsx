@@ -412,7 +412,7 @@ export default function Hero() {
 
             {/* CTA buttons */}
             <motion.div {...fadeUp(0.6)} className="hero-btns" style={{ display: 'flex', gap: 12, marginBottom: 40, flexWrap: 'wrap' }}>
-              <a href="/resume.pdf" download className="resume-btn">
+              <a href="https://drive.google.com/file/d/1PjtuKIioC4LXGgM2ZbCNjYLoVd829wgV/view?usp=sharing" download className="resume-btn">
                 <span><FileText size={16} /> View Resume</span>
               </a>
               <a href="#contact" className="ghost-btn">
@@ -510,4 +510,5 @@ function ProfileRing() {
       </div>
     </div>
   );
+
 }
