@@ -18,7 +18,7 @@ const SOCIAL_LINKS = [
   { icon: "geeks",     href: "https://www.geeksforgeeks.org/profile/ayushi20v5g7", label: "GFG"         },
   { icon: "codechef",  href: "https://www.codechef.com/users/apakr_friends",       label: "CodeChef"    },
   { icon: "git",       href: "https://github.com/Ayushi2006Sahu",                  label: "GitHub"      },
-  { icon: "linkedln",  href: "https://linkedin.com/in/yourusername",               label: "LinkedIn"    },
+  { icon: "linkedln",  href: "https://linkedin.com/in/ayushi-sahu-419921294/",      label: "LinkedIn"    },
 ];
 
 export default function Hero() {
@@ -512,3 +512,4 @@ function ProfileRing() {
   );
 
 }
+
